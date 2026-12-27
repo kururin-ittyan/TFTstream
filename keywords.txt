@@ -1,0 +1,29 @@
+TFTstream	KEYWORD1
+tftstream	KEYWORD1
+Display	KEYWORD1
+AdafruitGfxDriver	KEYWORD1
+Error	KEYWORD1
+Fixed	KEYWORD1
+FloatVal	KEYWORD1
+
+begin	KEYWORD2
+cursor	KEYWORD2
+field	KEYWORD2
+fill_rect	KEYWORD2
+draw_bar	KEYWORD2
+fg	KEYWORD2
+bg	KEYWORD2
+width	KEYWORD2
+hex	KEYWORD2
+dec	KEYWORD2
+fixed	KEYWORD2
+fval	KEYWORD2
+good	KEYWORD2
+fail	KEYWORD2
+clear	KEYWORD2
+last_error	KEYWORD2
+invalidate_field	KEYWORD2
+invalidate_all	KEYWORD2
+clear_screen	KEYWORD2
+
+TFTSTREAM_VERSION	LITERAL1
